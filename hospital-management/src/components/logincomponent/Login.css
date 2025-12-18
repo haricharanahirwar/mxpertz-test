@@ -1,0 +1,82 @@
+/* Full page light background and centered div */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5; /* White/light background */
+  padding: 1rem;
+}
+
+/* Login box styling */
+.login-box {
+  background-color: #ffffff; /* White box */
+  padding: 2.5rem;
+  border-radius: 15px;
+  width: 50%; /* 50% width */
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* subtle shadow */
+}
+
+/* Title styling */
+.login-title {
+  color: #333333;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Input styling */
+.form-control {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  color: #333333;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  margin-bottom: 1rem; /* Add spacing between inputs */
+}
+
+.form-control:focus {
+  background-color: #fff;
+  color: #333333;
+  box-shadow: 0 0 5px #34699a;
+  border: 1px solid #34699a;
+}
+
+/* Error text styling */
+.error-text {
+  color: #ff4d4f;
+  font-size: 0.85rem;
+}
+
+/* Button styling */
+.btn-primary {
+  background-color: #34699a;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  padding: 0.5rem 1.5rem;
+}
+
+/* Smaller button */
+.btn-small {
+  width: 40%; /* smaller than full width */
+  display: block;
+  margin: 0 auto;
+}
+
+.btn-primary:hover {
+  background-color: #1d4670;
+}
+
+/* Text color for labels */
+.text-light {
+  color: #333 !important;
+}
+
+/* Checkbox spacing */
+.form-check {
+  margin-bottom: 1rem;
+}

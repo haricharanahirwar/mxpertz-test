@@ -1,0 +1,21 @@
+.main-navbar-container{
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+   
+}
+h1{
+    margin-left: 20px;
+}
+.item-list {
+    display: flex;
+
+
+    text-align: center;
+    text-decoration: none;
+}
+li{
+    margin-left: 20px;
+    text-decoration: none;
+    text-align: center;
+}
